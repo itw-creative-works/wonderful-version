@@ -15,6 +15,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - `Security` in case of vulnerabilities.
 
 ---
+## [Unreleased]
+### Changed
+- (no issue) - Built with `prepare-package` 2. What the package does is unchanged.
+
+### Removed
+- (no issue) - The install counter `itwcw-package-analytics` is gone from the dependencies.
+
+---
 ## [1.0.0] - 2024-06-19
 ### Added
 - Initial release of the project 🚀

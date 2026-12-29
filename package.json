@@ -7,12 +7,14 @@
     "start": "node ./dist/index.js",
     "test": "npm run prepare && ./node_modules/mocha/bin/mocha test/ --recursive --timeout=10000",
     "prepare": "node -e \"require('prepare-package')()\"",
-    "prepare:watch": "nodemon -w ./src -e '*' --exec 'npm run prepare'"
+    "prepare:watch": "node -e \"require('prepare-package/watch')()\""
   },
   "preparePackage": {
     "input": "./src",
     "output": "./dist",
-    "replace": {}
+    "replace": {},
+    "type": "copy",
+    "hooks": {}
   },
   "engines": {
     "node": ">=6.0.0"
@@ -39,11 +41,12 @@
     "url": "https://github.com/itw-creative-works/wonderful-version/issues"
   },
   "homepage": "https://itwcreativeworks.com",
-  "dependencies": {
-    "itwcw-package-analytics": "^1.0.6"
-  },
   "devDependencies": {
     "mocha": "^8.4.0",
-    "prepare-package": "^1.1.14"
+    "prepare-package": "^2.3.0"
+  },
+  "private": false,
+  "publishConfig": {
+    "access": "public"
   }
 }
