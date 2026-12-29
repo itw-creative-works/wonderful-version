@@ -1,6 +1,6 @@
 {
   "name": "wonderful-version",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "A far-less-frustrating rendition of semver",
   "main": "./dist/index.js",
   "scripts": {
